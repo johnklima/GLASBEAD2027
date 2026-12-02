@@ -1909,8 +1909,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1265060712}
-  - component: {fileID: 1265060714}
   - component: {fileID: 1265060715}
+  - component: {fileID: 1265060714}
   m_Layer: 0
   m_Name: bell
   m_TagString: Untagged
@@ -1946,9 +1946,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08d8743704264c84c95a48b91cc07950, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  Multiplayer: {fileID: 0}
+  _uidString: edcdb57b-09a2-4e44-9a0b-3806d9a4bef3
+  BucketBehaviors:
+  - Name: Min
+    NetLOD: 0
+    Frequency: -1
+  - Name: Low
+    NetLOD: 1
+    Frequency: 10
+  - Name: Mid
+    NetLOD: 2
+    Frequency: 30
+  - Name: High
+    NetLOD: 3
+    Frequency: 50
+  - Name: Max
+    NetLOD: 4
+    Frequency: 120
+  Reliability: 2
   qp: {x: 0, y: 0, z: 0, w: 0}
   qn: {x: 0, y: 0, z: 0, w: 1}
   fling: 0
+  myFling: 0
+  debug: {fileID: 1051934872}
   head: {fileID: 0}
 --- !u!114 &1265060715
 MonoBehaviour:
@@ -2168,9 +2189,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08d8743704264c84c95a48b91cc07950, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlingStem
+  Multiplayer: {fileID: 0}
+  _uidString: 5bc8d02f-9afb-430c-831e-e615d6b6d4e0
+  BucketBehaviors:
+  - Name: Min
+    NetLOD: 0
+    Frequency: -1
+  - Name: Low
+    NetLOD: 1
+    Frequency: 10
+  - Name: Mid
+    NetLOD: 2
+    Frequency: 30
+  - Name: High
+    NetLOD: 3
+    Frequency: 50
+  - Name: Max
+    NetLOD: 4
+    Frequency: 120
+  Reliability: 2
   qp: {x: 0, y: 0, z: 0, w: 0}
   qn: {x: 0, y: 0, z: 0, w: 1}
   fling: 0
+  myFling: 0
+  debug: {fileID: 1051934872}
   head: {fileID: 0}
 --- !u!1 &1502132189
 GameObject:

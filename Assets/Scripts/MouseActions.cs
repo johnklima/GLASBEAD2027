@@ -26,6 +26,7 @@ public class MouseActions : MonoBehaviour
             flinger.qp = qlast;
             flinger.qn = qnow;
             flinger.fling = true;
+            flinger.Sync();
 
             thing = null;
         }
@@ -51,6 +52,8 @@ public class MouseActions : MonoBehaviour
                         FlingStem flinger = thing.GetComponent<FlingStem>();
                         flinger.fling = false;
                         
+                        flinger.SyncFull();
+
 
                     }
 

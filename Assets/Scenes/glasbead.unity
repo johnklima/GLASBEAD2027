@@ -399,73 +399,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 80334218}
   m_SourcePrefab: {fileID: 100100000, guid: 7ae4b9c08b42cc14ebca379a242bd908, type: 3}
---- !u!1 &206506893
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 206506894}
-  - component: {fileID: 206506895}
-  m_Layer: 0
-  m_Name: calculator
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &206506894
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 206506893}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1265060712}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &206506895
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 206506893}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1d0700b1066e4a87bd9fb534b0ffff01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: com.alteruna.multiplayer::Alteruna.Multiplayer.Unity.TransformSynchronizable
-  Multiplayer: {fileID: 459549123}
-  _uidString: a4fa6d74-f16e-4ae0-8608-cf1b87e87392
-  BucketBehaviors:
-  - Name: Min
-    NetLOD: 0
-    Frequency: -1
-  - Name: Low
-    NetLOD: 1
-    Frequency: 0
-  - Name: Mid
-    NetLOD: 2
-    Frequency: 0
-  - Name: High
-    NetLOD: 3
-    Frequency: 0
-  - Name: Max
-    NetLOD: 4
-    Frequency: 120
-  Reliability: 2
-  UseGlobalPosition: 0
-  OnlySyncFromRoomOwner: 0
-  refreshRate: 30
-  SyncedAxes: 511
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -1999,7 +1932,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1502132190}
-  - {fileID: 206506894}
   m_Father: {fileID: 1099200384}
   m_LocalEulerAnglesHint: {x: -61.654, y: -100.076, z: 8.889}
 --- !u!114 &1265060714
@@ -2014,8 +1946,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08d8743704264c84c95a48b91cc07950, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  q1: {x: 0, y: 0, z: 0, w: 0}
-  q2: {x: 0, y: 0, z: 0, w: 0}
+  qp: {x: 0, y: 0, z: 0, w: 0}
+  qn: {x: 0, y: 0, z: 0, w: 1}
   fling: 0
   head: {fileID: 0}
 --- !u!114 &1265060715
@@ -2187,7 +2119,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1029879444}
-  - {fileID: 1990259071}
   m_Father: {fileID: 1099200384}
   m_LocalEulerAnglesHint: {x: -35.055, y: 68.765, z: 0}
 --- !u!114 &1387521158
@@ -2237,8 +2168,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08d8743704264c84c95a48b91cc07950, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlingStem
-  q1: {x: 0, y: 0, z: 0, w: 0}
-  q2: {x: 0, y: 0, z: 0, w: 0}
+  qp: {x: 0, y: 0, z: 0, w: 0}
+  qn: {x: 0, y: 0, z: 0, w: 1}
   fling: 0
   head: {fileID: 0}
 --- !u!1 &1502132189
@@ -2572,73 +2503,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1891373609}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1990259070
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1990259071}
-  - component: {fileID: 1990259072}
-  m_Layer: 7
-  m_Name: calculator
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1990259071
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1990259070}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 4}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1387521157}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1990259072
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1990259070}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1d0700b1066e4a87bd9fb534b0ffff01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: com.alteruna.multiplayer::Alteruna.Multiplayer.Unity.TransformSynchronizable
-  Multiplayer: {fileID: 459549123}
-  _uidString: 910b2170-9002-4e42-87eb-3a3a80c01e21
-  BucketBehaviors:
-  - Name: Min
-    NetLOD: 0
-    Frequency: -1
-  - Name: Low
-    NetLOD: 1
-    Frequency: 0
-  - Name: Mid
-    NetLOD: 2
-    Frequency: 0
-  - Name: High
-    NetLOD: 3
-    Frequency: 0
-  - Name: Max
-    NetLOD: 4
-    Frequency: 120
-  Reliability: 2
-  UseGlobalPosition: 0
-  OnlySyncFromRoomOwner: 0
-  refreshRate: 30
-  SyncedAxes: 511
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

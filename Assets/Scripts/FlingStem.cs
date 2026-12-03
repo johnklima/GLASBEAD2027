@@ -18,58 +18,61 @@ public class FlingStem : Synchronizable
     {
         //debug.text += "DisassembleData \n";
         fling = reader.ReadBool();
-        myFling = fling;
+        qp = reader.ReadQuaternion();
+        qn = reader.ReadQuaternion();
+
+        //if (fling) { transform.GetComponent<TransformSynchronizable>().enabled = false; }
+        //else { transform.GetComponent<TransformSynchronizable>().enabled = true; }
        
     }
 
     public override void AssembleData(Writer writer, SerializeInfo info)
     {
         //debug.text += "AssembleData \n";
-        writer.Write(myFling); 
+        writer.Write(fling); 
+        writer.Write(qp);
+        writer.Write(qn);
+
         
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-
+    
     public void Sync()
     {
-        myFling = !fling;
-        Multiplayer.Sync(this);
+       Multiplayer.Sync(this);
     }
 
-    public void SyncFull()
-    {
-        myFling = false;
-        Multiplayer.Sync(this);
-    }
 
     // Update is called once per frame
     void Update()
     {
 
-    if (fling == false)
-    {
-        qp = Quaternion.identity;
-        qn = Quaternion.identity;
-            
-        return;
-    }
-            
+        if (fling == false)
+        {
+            //qp = Quaternion.identity;
+            //qn = Quaternion.identity;
 
-    float angularSpeed;
-    Vector3 axis;
+            transform.GetComponent<TransformSynchronizable>().enabled = true; 
+            return;
+        }
 
-    Quaternion delta = qp * Quaternion.Inverse(qn);
-    delta.ToAngleAxis(out angularSpeed, out axis);
+        transform.GetComponent<TransformSynchronizable>().enabled = false;
+    
 
-    // Ensure shortest rotation direction
-    if (angularSpeed > 180f)
-        angularSpeed -= 360f;
+        float angularSpeed;
+        Vector3 axis;
+
+        Quaternion delta = qp * Quaternion.Inverse(qn);
+        delta.ToAngleAxis(out angularSpeed, out axis);
+
+        // Ensure shortest rotation direction
+        if (angularSpeed > 180f)
+            angularSpeed -= 360f;
 
 
-    transform.rotation =
-        Quaternion.AngleAxis(angularSpeed * Time.deltaTime, axis)
-        * transform.rotation;
+        transform.rotation =
+            Quaternion.AngleAxis(angularSpeed * Time.deltaTime, axis)
+            * transform.rotation;
 
         
 

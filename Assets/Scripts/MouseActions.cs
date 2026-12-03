@@ -28,6 +28,7 @@ public class MouseActions : MonoBehaviour
             flinger.fling = true;
             flinger.Sync();
 
+            thing.GetComponent<TransformSynchronizable>().enabled = false;
             thing = null;
         }
         if (Input.GetMouseButton(0))
@@ -50,9 +51,10 @@ public class MouseActions : MonoBehaviour
                         //up the graph to object root
                         thing = thing.parent;
                         FlingStem flinger = thing.GetComponent<FlingStem>();
-                        flinger.fling = false;
-                        
-                        flinger.SyncFull();
+                        flinger.fling = false;                        
+                        flinger.Sync();
+
+                        thing.GetComponent<TransformSynchronizable>().enabled = true;
 
 
                     }

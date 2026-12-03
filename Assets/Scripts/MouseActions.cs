@@ -10,15 +10,14 @@ public class MouseActions : MonoBehaviour
     Vector3 worldPos = Vector3.zero;
 
     Quaternion previosRot;
-    private Vector3 axis;
-    private float angularSpeed;
-
+    
     // Update is called once per frame
     void Update()
     {
         if  (Input.GetMouseButtonUp(0) && thing)
         {
-            //
+            thing.GetComponent<TransformSynchronizable>().enabled = false;
+
             Quaternion qnow = thing.rotation;
             Quaternion qlast = previosRot;
             //fling by the difference
@@ -27,8 +26,7 @@ public class MouseActions : MonoBehaviour
             flinger.qn = qnow;
             flinger.fling = true;
             flinger.Sync();
-
-            thing.GetComponent<TransformSynchronizable>().enabled = false;
+            
             thing = null;
         }
         if (Input.GetMouseButton(0))
@@ -50,12 +48,16 @@ public class MouseActions : MonoBehaviour
                     {
                         //up the graph to object root
                         thing = thing.parent;
-                        FlingStem flinger = thing.GetComponent<FlingStem>();
-                        flinger.fling = false;                        
-                        flinger.Sync();
 
                         thing.GetComponent<TransformSynchronizable>().enabled = true;
 
+                        FlingStem flinger = thing.GetComponent<FlingStem>();
+                        flinger.fling = false;
+                        flinger.qp = Quaternion.identity;
+                        flinger.qn = Quaternion.identity;
+                        flinger.Sync();
+
+                        
 
                     }
 
@@ -84,8 +86,7 @@ public class MouseActions : MonoBehaviour
                 ray = Camera.main.ScreenPointToRay(Input.mousePosition);
                 if (Physics.Raycast(ray, out hit2, 100, layerMask))
                 {
-                    worldPos2 = hit2.point;
-                    
+                    worldPos2 = hit2.point;                    
 
                 }
 
@@ -107,8 +108,6 @@ public class MouseActions : MonoBehaviour
                 thing.rotation = Quaternion.Lerp(nowQ, nextQ, Time.deltaTime * 5);
                 
             }
-
-
 
         }
         else { thing = null; }

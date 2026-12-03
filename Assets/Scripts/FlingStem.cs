@@ -21,9 +21,7 @@ public class FlingStem : Synchronizable
         qp = reader.ReadQuaternion();
         qn = reader.ReadQuaternion();
 
-        //if (fling) { transform.GetComponent<TransformSynchronizable>().enabled = false; }
-        //else { transform.GetComponent<TransformSynchronizable>().enabled = true; }
-       
+        
     }
 
     public override void AssembleData(Writer writer, SerializeInfo info)

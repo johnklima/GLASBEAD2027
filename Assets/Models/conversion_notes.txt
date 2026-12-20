@@ -1,0 +1,13 @@
+centerrotate: 42 vertices, 48 faces; material centerrotate:106 missing; used Default.mat ID 106
+cursor: 12 vertices, 6 faces
+mask: 4 vertices, 1 faces; special texture mode requires Unity shader setup
+pickplane: 4 vertices, 1 faces; double-sided flag requires Unity material setting
+pitch2: 28 vertices, 38 faces; double-sided flag requires Unity material setting
+pitch2play: 28 vertices, 38 faces; double-sided flag requires Unity material setting
+ray: 19 vertices, 18 faces; double-sided flag requires Unity material setting
+Sky1: 240 vertices, 64 faces; special texture mode requires Unity shader setup
+sphere: 62 vertices, 72 faces
+sphere_inv: 62 vertices, 72 faces
+spike: 84 vertices, 108 faces
+UserRay: 64 vertices, 72 faces
+Original polygon winding and coordinates retained. Unity may triangulate polygons on import.

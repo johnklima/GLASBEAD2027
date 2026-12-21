@@ -3,7 +3,12 @@ guid: 14f9d87dc6bdc55468b86faf096893d9
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pitch2play_material_0
+    second: {fileID: 2100000, guid: 85cdf8f7acfe9b2469e4de80607eee6b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

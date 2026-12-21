@@ -3,7 +3,12 @@ guid: 0463983fdf3d2d24fa220608b21eb6ec
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sphere_inv_OrangeRed_103
+    second: {fileID: 2100000, guid: abbe398dd663f4b42b64289273d196db, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

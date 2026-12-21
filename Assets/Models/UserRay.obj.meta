@@ -3,7 +3,12 @@ guid: e30a92f0be29c3f40b4c15a9b73acaf2
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: UserRay_floral_3
+    second: {fileID: 2100000, guid: ea30a28c1556e4144b98e73f378342c1, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

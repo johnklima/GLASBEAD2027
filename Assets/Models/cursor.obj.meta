@@ -3,7 +3,12 @@ guid: e06c7ffaa4611bf4792a221383451e10
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cursor_PaleTurquoise_48
+    second: {fileID: 2100000, guid: 9bebd9d1d023c3246b154026e3327fd2, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

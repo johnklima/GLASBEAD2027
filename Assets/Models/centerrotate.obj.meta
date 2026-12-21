@@ -3,7 +3,12 @@ guid: 037676f73db5f414696ba1623e7102ff
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: centerrotate_DeepPink_106
+    second: {fileID: 2100000, guid: 186f5dc897c9c654ebad818c519030e0, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

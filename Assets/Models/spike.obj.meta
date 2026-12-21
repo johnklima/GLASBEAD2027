@@ -3,7 +3,12 @@ guid: e6049bc56a9adae4091747a6f1168124
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: spike_WhiteSmoke_1
+    second: {fileID: 2100000, guid: 0a25f29e15ac23745b39249ebf5fe579, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

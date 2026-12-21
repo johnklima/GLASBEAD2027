@@ -3,7 +3,12 @@ guid: b231abbdadd756e468264d8cc5734b16
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ray_OldLace_4
+    second: {fileID: 2100000, guid: f1928469e430cb640b15eda0ec27564e, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
